@@ -9,8 +9,8 @@ input.on_gesture(Gesture.SHAKE, on_gesture_shake)
 # Tlačítko A: nízký tón
 
 def on_button_pressed_a():
-    basic.show_string("A")
-    music.play_tone(262, music.beat(BeatFraction.HALF))
+    basic.show_string("A zmáčknuto")
+    music.play_tone(282, music.beat(BeatFraction.HALF))
 input.on_button_pressed(Button.A, on_button_pressed_a)
 
 # Dotyk loga, jen V2

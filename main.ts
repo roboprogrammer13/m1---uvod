@@ -5,8 +5,8 @@ input.onGesture(Gesture.Shake, function on_gesture_shake() {
 })
 //  Tlačítko A: nízký tón
 input.onButtonPressed(Button.A, function on_button_pressed_a() {
-    basic.showString("A")
-    music.playTone(262, music.beat(BeatFraction.Half))
+    basic.showString("A zmáčknuto")
+    music.playTone(282, music.beat(BeatFraction.Half))
 })
 //  Dotyk loga, jen V2
 input.onLogoEvent(TouchButtonEvent.Pressed, function on_logo_pressed() {
